@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="468pt" height="270pt" viewBox="0 0 468 270" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T11:17:54.279327</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 270 
+L 468 270 
+L 468 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 117 199.584 
+L 449.28 199.584 
+L 449.28 69.984 
+L 117 69.984 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="me05fc88451" d="M 0 0 
+L 0 3 
+" style="stroke: #333333; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#me05fc88451" x="117" y="203.584" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="117" y="216.255" transform="rotate(-0 117 216.255)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#me05fc88451" x="173.856553" y="203.584" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="173.856553" y="216.255" transform="rotate(-0 173.856553 216.255)">100.000</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#me05fc88451" x="230.713107" y="203.584" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="230.713107" y="216.255" transform="rotate(-0 230.713107 216.255)">200.000</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#me05fc88451" x="287.56966" y="203.584" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="287.56966" y="216.255" transform="rotate(-0 287.56966 216.255)">300.000</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#me05fc88451" x="344.426213" y="203.584" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="344.426213" y="216.255" transform="rotate(-0 344.426213 216.255)">400.000</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#me05fc88451" x="401.282767" y="203.584" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="401.282767" y="216.255" transform="rotate(-0 401.282767 216.255)">500.000</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="283.14" y="231.1775" transform="rotate(-0 283.14 231.1775)">Pessoas</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_3">
+    <path d="M 117 203.584 
+L 401.282767 203.584 
+" style="fill: none; stroke: #333333; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 117 101.175864 
+L 368.727273 101.175864 
+L 368.727273 78.331119 
+L 117 78.331119 
+z
+" clip-path="url(#p5296634d1c)" style="fill: #f3d9c9"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 117 145.108068 
+L 259.19028 145.108068 
+L 259.19028 122.263322 
+L 117 122.263322 
+z
+" clip-path="url(#p5296634d1c)" style="fill: #d98f6b"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 117 189.040271 
+L 196.917571 189.040271 
+L 196.917571 166.195525 
+L 117 166.195525 
+z
+" clip-path="url(#p5296634d1c)" style="fill: #8c2d19"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #222222" x="111.336136" y="91.755992" transform="rotate(-0 111.336136 91.755992)">Até 400 m</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #222222" x="373.258364" y="91.721507" transform="rotate(-0 373.258364 91.721507)">442.741 (53,13%)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #222222" x="111.336136" y="135.688195" transform="rotate(-0 111.336136 135.688195)">400–800 m</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #222222" x="263.721371" y="135.653711" transform="rotate(-0 263.721371 135.653711)">250.086 (30,01%)</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #222222" x="111.336136" y="175.6665" transform="rotate(-0 111.336136 175.6665)">Acima de 800 m</text>
+   </g>
+   <g id="text_13">
+    <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #555555" x="111.336136" y="188.671661" transform="rotate(-0 111.336136 188.671661)">vai até 5.028,9 m</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #222222" x="201.448662" y="179.585914" transform="rotate(-0 201.448662 179.585914)">140.560 (16,87%)</text>
+   </g>
+   <g id="line2d_7">
+    <path d="M 117 191.676203 
+L 117 75.695186 
+" style="fill: none; stroke: #333333; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 9.8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #111111" x="9.36" y="25.2588" transform="rotate(-0 9.36 25.2588)">53,13% da população urbana vive a até 400 m de uma praça ou parque mapeado no OSM</text>
+  </g>
+  <g id="text_16">
+   <text style="font-style: italic; font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #444444" x="9.36" y="47.7025" transform="rotate(-0 9.36 47.7025)">Base: 833.387 pessoas em 1.744 setores urbanos com moradores</text>
+  </g>
+  <g id="text_17">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #555555" x="9.36" y="248.672" transform="rotate(-0 9.36 248.672)">Distância em linha reta do setor à borda da praça ou parque mais próximo.</text>
+  </g>
+  <g id="text_18">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #555555" x="9.36" y="259.872" transform="rotate(-0 9.36 259.872)">Fonte: IBGE, Censo 2022 (V0001); OSM, 2026-11-03.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5296634d1c">
+   <rect x="117" y="69.984" width="332.28" height="129.6"/>
+  </clipPath>
+ </defs>
+</svg>

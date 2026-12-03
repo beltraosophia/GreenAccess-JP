@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="468pt" height="230.4pt" viewBox="0 0 468 230.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T21:03:53.425704</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 230.4 
+L 468 230.4 
+L 468 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 187.2 179.712 
+L 444.6 179.712 
+L 444.6 59.904 
+L 187.2 59.904 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 217.076786 87.552 
+L 366.858642 87.552 
+" clip-path="url(#p0165f84d87)" style="fill: none; stroke: #999999; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 243.71561 124.416 
+L 281.426786 124.416 
+" clip-path="url(#p0165f84d87)" style="fill: none; stroke: #999999; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 208.425748 161.28 
+L 320.496429 161.28 
+" clip-path="url(#p0165f84d87)" style="fill: none; stroke: #999999; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_4">
+      <defs>
+       <path id="mb3cbda428d" d="M 0 0 
+L 0 3 
+" style="stroke: #333333; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#mb3cbda428d" x="187.2" y="183.712" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="187.2" y="196.383" transform="rotate(-0 187.2 196.383)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mb3cbda428d" x="251.55" y="183.712" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="251.55" y="196.383" transform="rotate(-0 251.55 196.383)">25%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mb3cbda428d" x="315.9" y="183.712" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="315.9" y="196.383" transform="rotate(-0 315.9 196.383)">50%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#mb3cbda428d" x="380.25" y="183.712" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="380.25" y="196.383" transform="rotate(-0 380.25 196.383)">75%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mb3cbda428d" x="444.6" y="183.712" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="444.6" y="196.383" transform="rotate(-0 444.6 196.383)">100%</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="315.9" y="211.468063" transform="rotate(-0 315.9 211.468063)">Proporção do total (%)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9">
+      <defs>
+       <path id="m5863c8a219" d="M 0 0 
+L -3 0 
+" style="stroke: #333333; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#m5863c8a219" x="183.2" y="161.28" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #333333" x="176.7" y="164.547" transform="rotate(-0 176.7 164.547)">500 a menos de 2.500 m²: 116 espaços</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m5863c8a219" x="183.2" y="124.416" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #333333" x="176.7" y="127.683" transform="rotate(-0 176.7 127.683)">2.500 a menos de 10.000 m²: 82 espaços</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m5863c8a219" x="183.2" y="87.552" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #333333" x="176.7" y="90.819" transform="rotate(-0 176.7 90.819)">10.000 m² ou mais: 26 espaços</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 183.2 161.28 
+L 183.2 87.552 
+" style="fill: none; stroke: #333333; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 187.2 183.712 
+L 444.6 183.712 
+" style="fill: none; stroke: #333333; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m307c8ab965" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #0072b2; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p0165f84d87)">
+     <use xlink:href="#m307c8ab965" x="366.858642" y="87.552" style="fill: #0072b2; stroke: #0072b2; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m579a064665" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #d55e00; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p0165f84d87)">
+     <use xlink:href="#m579a064665" x="217.076786" y="87.552" style="fill: #d55e00; stroke: #d55e00; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #c35600" x="213.473186" y="89.44325" transform="rotate(-0 213.473186 89.44325)">11,6%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #0072b2" x="370.462242" y="89.44325" transform="rotate(-0 370.462242 89.44325)">69,8%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #c35600" x="217.076786" y="77.05342" transform="rotate(-0 217.076786 77.05342)">espaços</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #0072b2" x="366.858642" y="77.05342" transform="rotate(-0 366.858642 77.05342)">área</text>
+   </g>
+   <g id="PathCollection_3">
+    <g clip-path="url(#p0165f84d87)">
+     <use xlink:href="#m307c8ab965" x="243.71561" y="124.416" style="fill: #0072b2; stroke: #0072b2; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_4">
+    <g clip-path="url(#p0165f84d87)">
+     <use xlink:href="#m579a064665" x="281.426786" y="124.416" style="fill: #d55e00; stroke: #d55e00; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #0072b2" x="240.11201" y="126.30725" transform="rotate(-0 240.11201 126.30725)">22,0%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #c35600" x="285.030386" y="126.30725" transform="rotate(-0 285.030386 126.30725)">36,6%</text>
+   </g>
+   <g id="PathCollection_5">
+    <g clip-path="url(#p0165f84d87)">
+     <use xlink:href="#m307c8ab965" x="208.425748" y="161.28" style="fill: #0072b2; stroke: #0072b2; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_6">
+    <g clip-path="url(#p0165f84d87)">
+     <use xlink:href="#m579a064665" x="320.496429" y="161.28" style="fill: #d55e00; stroke: #d55e00; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #0072b2" x="204.822148" y="163.17125" transform="rotate(-0 204.822148 163.17125)">8,2%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #c35600" x="324.100029" y="163.17125" transform="rotate(-0 324.100029 163.17125)">51,8%</text>
+   </g>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 10px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #111111" x="9.36" y="23.388" transform="rotate(-0 9.36 23.388)">Os 26 maiores espaços somam 69,8% da área mapeada</text>
+  </g>
+  <g id="text_19">
+   <text style="font-style: italic; font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #444444" x="9.36" y="40.7905" transform="rotate(-0 9.36 40.7905)">Base: inventário de 224 espaços somando 1,9 km²</text>
+  </g>
+  <g id="text_20">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #555555" x="9.36" y="218.976" transform="rotate(-0 9.36 218.976)">Fonte: OpenStreetMap, 2026-11-03.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0165f84d87">
+   <rect x="187.2" y="59.904" width="257.4" height="119.808"/>
+  </clipPath>
+ </defs>
+</svg>

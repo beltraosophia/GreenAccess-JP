@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="468pt" height="417.6pt" viewBox="0 0 468 417.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-17T23:50:52.170001</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 417.6 
+L 468 417.6 
+L 468 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 102.96 309.024 
+L 280.8 309.024 
+L 280.8 96.048 
+L 102.96 96.048 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m84f0cab3ec" d="M 0 0 
+L 0 3 
+" style="stroke: #555555; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#m84f0cab3ec" x="102.96" y="312.024" style="fill: #555555; stroke: #555555; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="102.96" y="324.195" transform="rotate(-0 102.96 324.195)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m84f0cab3ec" x="147.42" y="312.024" style="fill: #555555; stroke: #555555; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="147.42" y="324.195" transform="rotate(-0 147.42 324.195)">10%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m84f0cab3ec" x="191.88" y="312.024" style="fill: #555555; stroke: #555555; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="191.88" y="324.195" transform="rotate(-0 191.88 324.195)">20%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m84f0cab3ec" x="236.34" y="312.024" style="fill: #555555; stroke: #555555; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="236.34" y="324.195" transform="rotate(-0 236.34 324.195)">30%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m84f0cab3ec" x="280.8" y="312.024" style="fill: #555555; stroke: #555555; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="280.8" y="324.195" transform="rotate(-0 280.8 324.195)">40%</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; fill: #333333" transform="translate(106.38 337.3915)">Pessoas do grupo acima de 800 m, em linha reta,</text>
+     <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; fill: #333333" transform="translate(96.778125 345.46325)">de uma praça ou parque mapeado no OpenStreetMap</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_3">
+    <path d="M 102.96 117.556467 
+L 171.193706 117.556467 
+L 171.193706 106.591366 
+L 102.96 106.591366 
+z
+" clip-path="url(#p348536c7ce)" style="fill: #2b5c8f"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 102.96 131.895446 
+L 242.563044 131.895446 
+L 242.563044 120.930345 
+L 102.96 120.930345 
+z
+" clip-path="url(#p348536c7ce)" style="fill: #e69f00"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 102.96 159.729933 
+L 152.140731 159.729933 
+L 152.140731 148.764832 
+L 102.96 148.764832 
+z
+" clip-path="url(#p348536c7ce)" style="fill: #2b5c8f"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 102.96 174.068911 
+L 246.87073 174.068911 
+L 246.87073 163.10381 
+L 102.96 163.10381 
+z
+" clip-path="url(#p348536c7ce)" style="fill: #e69f00"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 102.96 201.903398 
+L 194.47903 201.903398 
+L 194.47903 190.938297 
+L 102.96 190.938297 
+z
+" clip-path="url(#p348536c7ce)" style="fill: #2b5c8f"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 102.96 216.242376 
+L 178.111473 216.242376 
+L 178.111473 205.277275 
+L 102.96 205.277275 
+z
+" clip-path="url(#p348536c7ce)" style="fill: #e69f00"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 102.96 244.076863 
+L 205.299329 244.076863 
+L 205.299329 233.111762 
+L 102.96 233.111762 
+z
+" clip-path="url(#p348536c7ce)" style="fill: #2b5c8f"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 102.96 258.415842 
+L 135.273706 258.415842 
+L 135.273706 247.450741 
+L 102.96 247.450741 
+z
+" clip-path="url(#p348536c7ce)" style="fill: #e69f00"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 102.96 286.250329 
+L 102.96 286.250329 
+L 102.96 275.285228 
+L 102.96 275.285228 
+z
+" clip-path="url(#p348536c7ce)" style="fill: #2b5c8f"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 102.96 300.589307 
+L 136.702945 300.589307 
+L 136.702945 289.624206 
+L 102.96 289.624206 
+z
+" clip-path="url(#p348536c7ce)" style="fill: #e69f00"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 102.96 312.024 
+L 280.8 312.024 
+" style="fill: none; stroke: #555555; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 102.96 303.119715 
+L 102.96 104.060958 
+" clip-path="url(#p348536c7ce)" style="fill: none; stroke: #555555; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #333333" x="96.291" y="114.808636" transform="rotate(-0 96.291 114.808636)">1º quintil</text>
+   </g>
+   <g id="text_8">
+    <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #555555" x="96.291" y="128.240895" transform="rotate(-0 96.291 128.240895)">R$ 516 a 1.355</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #2b5c8f" x="173.861306" y="113.853917" transform="rotate(-0 173.861306 113.853917)">15,3%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #2b5c8f" x="431.964" y="113.853917" transform="rotate(-0 431.964 113.853917)">84.732</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #2b5c8f" x="198.758906" y="113.853917" transform="rotate(-0 198.758906 113.853917)">Favelas e Comunidades Urbanas</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #8a5a00" x="245.230644" y="128.192895" transform="rotate(-0 245.230644 128.192895)">31,4%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #8a5a00" x="431.964" y="128.192895" transform="rotate(-0 431.964 128.192895)">81.332</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #8a5a00" x="270.128244" y="128.192895" transform="rotate(-0 270.128244 128.192895)">Demais setores urbanos</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #333333" x="96.291" y="156.982101" transform="rotate(-0 96.291 156.982101)">2º quintil</text>
+   </g>
+   <g id="text_16">
+    <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #555555" x="96.291" y="170.41436" transform="rotate(-0 96.291 170.41436)">R$ 1.361 a 1.833</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #2b5c8f" x="154.808331" y="156.027382" transform="rotate(-0 154.808331 156.027382)">11,1%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #2b5c8f" x="431.964" y="156.027382" transform="rotate(-0 431.964 156.027382)">22.980</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #8a5a00" x="249.53833" y="170.36636" transform="rotate(-0 249.53833 170.36636)">32,4%</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #8a5a00" x="431.964" y="170.36636" transform="rotate(-0 431.964 170.36636)">142.697</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #333333" x="96.291" y="199.155567" transform="rotate(-0 96.291 199.155567)">3º quintil</text>
+   </g>
+   <g id="text_22">
+    <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #555555" x="96.291" y="212.587826" transform="rotate(-0 96.291 212.587826)">R$ 1.834 a 2.488</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #2b5c8f" x="197.14663" y="198.200848" transform="rotate(-0 197.14663 198.200848)">20,6%</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #2b5c8f" x="431.964" y="198.200848" transform="rotate(-0 431.964 198.200848)">1.608</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #8a5a00" x="180.779073" y="212.539826" transform="rotate(-0 180.779073 212.539826)">16,9%</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #8a5a00" x="431.964" y="212.539826" transform="rotate(-0 431.964 212.539826)">164.342</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #333333" x="96.291" y="241.329032" transform="rotate(-0 96.291 241.329032)">4º quintil</text>
+   </g>
+   <g id="text_28">
+    <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #555555" x="96.291" y="254.761291" transform="rotate(-0 96.291 254.761291)">R$ 2.491 a 5.068</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #2b5c8f" x="207.966929" y="240.374313" transform="rotate(-0 207.966929 240.374313)">23,0%</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #2b5c8f" x="431.964" y="240.374313" transform="rotate(-0 431.964 240.374313)">656</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #8a5a00" x="137.941306" y="254.713291" transform="rotate(-0 137.941306 254.713291)">7,3%</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #8a5a00" x="431.964" y="254.713291" transform="rotate(-0 431.964 254.713291)">165.244</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #333333" x="96.291" y="283.502498" transform="rotate(-0 96.291 283.502498)">5º quintil</text>
+   </g>
+   <g id="text_34">
+    <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #555555" x="96.291" y="296.934756" transform="rotate(-0 96.291 296.934756)">R$ 5.088 a 31.067</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #2b5c8f" x="105.6276" y="282.547778" transform="rotate(-0 105.6276 282.547778)">0,0%</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #2b5c8f" x="431.964" y="282.547778" transform="rotate(-0 431.964 282.547778)">16</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #8a5a00" x="139.370545" y="296.886756" transform="rotate(-0 139.370545 296.886756)">7,6%</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #8a5a00" x="431.964" y="296.886756" transform="rotate(-0 431.964 296.886756)">165.966</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: end; fill: #333333" x="431.964" y="96.752143" transform="rotate(-0 431.964 96.752143)">Pessoas na base</text>
+   </g>
+  </g>
+  <g id="text_40">
+   <text style="font-size: 9.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; fill: #333333" transform="translate(12.168 20.2602)">Nos dois quintis de menor renda, o percentual acima de 800 m é menor</text>
+   <text style="font-size: 9.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; fill: #333333" transform="translate(12.168 29.998294)">nas Favelas e Comunidades Urbanas (15,3% e 11,1%) do que nos demais</text>
+   <text style="font-size: 9.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; fill: #333333" transform="translate(12.168 39.736388)">setores urbanos (31,4% e 32,4%)</text>
+  </g>
+  <g id="text_41">
+   <text style="font-style: italic; font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #555555" x="12.168" y="69.7057" transform="rotate(-0 12.168 69.7057)">Base: 829.573 pessoas em 1.707 setores com renda do responsável divulgada</text>
+  </g>
+  <g id="text_42">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; fill: #555555" transform="translate(12.168 371.879)">Cada percentual vale para o grupo e o quintil indicados. Os quintis são ordenados pela renda média</text>
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; fill: #555555" transform="translate(12.168 379.951)">mensal do responsável no setor. O 3º, o 4º e o 5º quintil têm poucas pessoas nas Favelas e</text>
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; fill: #555555" transform="translate(12.168 388.1115)">Comunidades Urbanas (veja a coluna Pessoas na base), e com poucas pessoas o percentual varia muito.</text>
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; fill: #555555" transform="translate(12.168 396.272)">Ficam fora 37 setores (3.814 pessoas) por sigilo de renda.</text>
+  </g>
+  <g id="text_43">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #555555" x="12.168" y="407.472" transform="rotate(-0 12.168 407.472)">Fonte: IBGE, Censo 2022 (V0001, V06004); OSM, 2026-11-03.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p348536c7ce">
+   <rect x="102.96" y="96.048" width="177.84" height="212.976"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,114 @@
+{
+  "1.0-scb-ingestao-limpeza-censo-boxplot-populacao": {
+    "alt": "Boxplot horizontal estilo Tufte com duas linhas, em eixo de 0 a 1.000 pessoas, acompanhado das colunas Setores e Maior setor (pessoas). Favelas e Comunidades Urbanas (329 setores): percentil 5 de 67,4, 1º quartil de 149, mediana de 285, 3º quartil de 480, percentil 95 de 749,2 e maior setor com 1.318 pessoas. Demais setores urbanos (1.415 setores): percentil 5 de 84,7, 1º quartil de 366,5, mediana de 503, 3º quartil de 650, percentil 95 de 894 e maior setor com 2.078 pessoas.",
+    "legenda": "Distribuição da população residente nos 1.744 setores censitários urbanos com moradores (833.387 pessoas), comparando Favelas e Comunidades Urbanas (329 setores) e demais setores urbanos (1.415 setores). Cada linha representa o intervalo do percentil 5 ao percentil 95 (linha fina), o intervalo interquartil do 1º ao 3º quartil (traço mais espesso) e a mediana (ponto); o maior setor de cada grupo figura na coluna da direita.",
+    "nome": "1.0-scb-ingestao-limpeza-censo-boxplot-populacao",
+    "png": "1.0-scb-ingestao-limpeza-censo-boxplot-populacao.png",
+    "svg": "1.0-scb-ingestao-limpeza-censo-boxplot-populacao.svg",
+    "titulo": "Setores em Favelas e Comunidades Urbanas têm população mediana menor: 285 pessoas, ante 503 nos demais setores urbanos"
+  },
+  "1.0-scb-ingestao-limpeza-censo-cobertura": {
+    "alt": "Gráfico de pontos horizontais partindo de zero. O sigilo atinge até 6,4% dos setores, mas no máximo 1,5% dos moradores.",
+    "legenda": "Gráfico de pontos comparando a proporção dos 1.744 setores urbanos com moradores sob sigilo estatístico e a proporção dos moradores que vivem neles, para idade de 60 anos ou mais, idade de 0 a 14 anos e renda do responsável.",
+    "nome": "1.0-scb-ingestao-limpeza-censo-cobertura",
+    "png": "1.0-scb-ingestao-limpeza-censo-cobertura.png",
+    "svg": "1.0-scb-ingestao-limpeza-censo-cobertura.svg",
+    "titulo": "O sigilo atinge até 6,4% dos setores, mas no máximo 1,5% dos moradores"
+  },
+  "2.0-scb-inventario-osm-pracas-parques-mapa-inventario": {
+    "alt": "Mapa com a linha cinza-escura do limite municipal de João Pessoa, o contorno dos 1.778 setores censitários e, em verde, 198 praças e parques mapeados no OpenStreetMap.",
+    "legenda": "Polígonos do inventário (198 espaços com área mínima de 500 m² no município, recortados ao limite municipal) sobre os contornos dos 1.778 setores censitários e a linha do limite de João Pessoa.",
+    "nome": "2.0-scb-inventario-osm-pracas-parques-mapa-inventario",
+    "png": "2.0-scb-inventario-osm-pracas-parques-mapa-inventario.png",
+    "svg": "2.0-scb-inventario-osm-pracas-parques-mapa-inventario.svg",
+    "titulo": "198 praças e parques mapeados no OSM aparecem no município"
+  },
+  "2.0-scb-inventario-osm-pracas-parques-tamanho-espacos": {
+    "alt": "Gráfico de halteres horizontal comparando a proporção de espaços e da área para os 224 espaços do inventário em três faixas de área: 10.000 m² ou mais (26 espaços, 69,8% da área), 2.500 a menos de 10.000 m² (82 espaços, 22,0% da área) e 500 a menos de 2.500 m² (116 espaços, 8,2% da área).",
+    "legenda": "Proporção de espaços e da área mapeada segundo a faixa de área. Os cortes de área (2.500 e 10.000 m²) e o mínimo de 500 m² são convenções do trabalho.",
+    "nome": "2.0-scb-inventario-osm-pracas-parques-tamanho-espacos",
+    "png": "2.0-scb-inventario-osm-pracas-parques-tamanho-espacos.png",
+    "svg": "2.0-scb-inventario-osm-pracas-parques-tamanho-espacos.svg",
+    "titulo": "Os 26 maiores espaços somam 69,8% da área mapeada"
+  },
+  "3.0-scb-proximidade-setores-espacos-barras-faixas-distancia": {
+    "alt": "Gráfico de barras horizontais partindo de zero com a população urbana de João Pessoa por faixa de distância até a praça ou parque mapeado mais próximo: Até 400 m com 442.741 pessoas (53,13%), 400–800 m com 250.086 pessoas (30,01%) e Acima de 800 m com 140.560 pessoas (16,87%).",
+    "legenda": "População residente nos 1.744 setores censitários urbanos com moradores (833.387 pessoas) por faixa de distância até a praça ou parque mapeado no OpenStreetMap mais próximo. Os limiares de 400 m e 800 m são convenções do projeto; a faixa acima de 800 m inclui todos os setores com moradores nessa condição, até a distância máxima da base (5.028,9 m). Os 30 setores urbanos sem moradores ficam fora da base. Distância em linha reta do ponto representativo do setor até a borda do espaço mais próximo.",
+    "nome": "3.0-scb-proximidade-setores-espacos-barras-faixas-distancia",
+    "png": "3.0-scb-proximidade-setores-espacos-barras-faixas-distancia.png",
+    "svg": "3.0-scb-proximidade-setores-espacos-barras-faixas-distancia.svg",
+    "titulo": "53,13% da população urbana vive a até 400 m de uma praça ou parque mapeado no OSM"
+  },
+  "3.0-scb-proximidade-setores-espacos-mapa-circulos-populacao-faixas": {
+    "alt": "Mapa de círculos proporcionais por setor urbano de João Pessoa segundo a faixa de distância até a praça ou parque mapeado no OpenStreetMap mais próximo: Até 400 m: 897 setores e 442.741 pessoas (53,13%); 400–800 m: 525 setores e 250.086 pessoas (30,01%); Acima de 800 m: 322 setores e 140.560 pessoas (16,87%).",
+    "legenda": "População residente nos 1.744 setores censitários urbanos com moradores de João Pessoa (833.387 pessoas), em círculos proporcionais por faixa de distância à praça ou parque mapeado no OpenStreetMap mais próximo. Setores sem moradores (30 setores) ou pouco habitados aparecem sem círculo ou com símbolo reduzido, pois a área representa pessoas e não a extensão do setor.",
+    "nome": "3.0-scb-proximidade-setores-espacos-mapa-circulos-populacao-faixas",
+    "png": "3.0-scb-proximidade-setores-espacos-mapa-circulos-populacao-faixas.png",
+    "svg": "3.0-scb-proximidade-setores-espacos-mapa-circulos-populacao-faixas.svg",
+    "titulo": "322 setores, com 140.560 pessoas, ficam a mais de 800 m de uma praça ou parque mapeado no OSM"
+  },
+  "3.0-scb-proximidade-setores-espacos-mapa-territorio-faixas-distancia": {
+    "alt": "Mapa de território de João Pessoa dividido em zonas de distância até a praça ou parque mapeado no OpenStreetMap mais próximo: Até 400 m com 62,69 km² (35,13%), 400–800 m com 47,86 km² (26,81%) e Acima de 800 m com 67,93 km² (38,06%).",
+    "legenda": "Distribuição do território urbano de João Pessoa nos 1.778 setores da malha municipal (178,48 km² nos 1.774 setores urbanos, incluindo os 30 setores sem moradores) segundo a distância à praça ou parque mapeado no OpenStreetMap mais próximo, com o branco representando os 4 setores não urbanos da malha (31,62 km²). Os percentuais territoriais refletem a extensão contínua do solo urbano e medem dimensão distinta da distribuição de pessoas.",
+    "nome": "3.0-scb-proximidade-setores-espacos-mapa-territorio-faixas-distancia",
+    "png": "3.0-scb-proximidade-setores-espacos-mapa-territorio-faixas-distancia.png",
+    "svg": "3.0-scb-proximidade-setores-espacos-mapa-territorio-faixas-distancia.svg",
+    "titulo": "35,13% do território urbano fica a até 400 m, 26,81% entre 400 e 800 m e 38,06% a mais de 800 m de uma praça ou parque mapeado no OSM"
+  },
+  "3.0-scb-proximidade-setores-espacos-pirulitos-limiares-distancia": {
+    "alt": "Gráfico de pirulitos horizontais partindo de zero com a população urbana de João Pessoa acima de sete limiares de distância até a praça ou parque mapeado no OpenStreetMap mais próximo: mais de 400 m com 390.646 pessoas (46,87%, 847 setores); mais de 800 m com 140.560 pessoas (16,87%, 322 setores); mais de 1.000 m com 90.771 pessoas (10,89%, 207 setores); mais de 1.500 m com 38.748 pessoas (4,65%, 84 setores); mais de 2.000 m com 15.134 pessoas (1,82%, 36 setores); mais de 3.000 m com 1.435 pessoas (0,17%, 6 setores); mais de 4.000 m com 248 pessoas (0,03%, 2 setores).",
+    "legenda": "População residente e número de setores acima de cada limiar de distância até a praça ou parque mapeado no OpenStreetMap mais próximo. Base: 833.387 pessoas em 1.744 setores censitários urbanos com moradores (os 30 setores urbanos sem moradores ficam fora da base). Os limiares de 400 m e 800 m são do projeto e os de 1.000 m a 4.000 m são convenção gráfica; as linhas têm espaçamento igual e não representam passos iguais de distância, e cada linha inclui as linhas abaixo dela (distância máxima de 5.028,9 m). Distância em linha reta do ponto representativo do setor até a borda do espaço mais próximo.",
+    "nome": "3.0-scb-proximidade-setores-espacos-pirulitos-limiares-distancia",
+    "png": "3.0-scb-proximidade-setores-espacos-pirulitos-limiares-distancia.png",
+    "svg": "3.0-scb-proximidade-setores-espacos-pirulitos-limiares-distancia.svg",
+    "titulo": "46,87% da população urbana vive a mais de 400 m e 16,87% a mais de 800 m de uma praça ou parque mapeado no OSM"
+  },
+  "4.0-scb-indicadores-idade-fcu-bairros-grupos-400-800": {
+    "alt": "Gráfico de inclinação (slopegraph) com quatro linhas ligando o percentual acima de 400 m ao percentual acima de 800 m de uma praça ou parque mapeado no OpenStreetMap: Favelas e Comunidades Urbanas passa de 52,6% para 14,8% e Demais setores urbanos de 46,0% para 17,2%, invertendo a posição entre os dois limiares; 0–14 anos passa de 49,5% para 19,2% e 60+ anos de 41,5% para 13,5%.",
+    "legenda": "Percentual das pessoas de cada um dos quatro grupos (Favelas e Comunidades Urbanas, demais setores urbanos, 0 a 14 anos e 60 anos ou mais) residentes em setores censitários urbanos acima de 400 m e acima de 800 m até a praça ou parque mapeado no OpenStreetMap mais próximo. Os recortes de 0 a 14 anos e de 60 anos ou mais excluem setores sob sigilo estatístico do próprio grupo. Os limiares de 400 m e 800 m são convenções do trabalho, e a distância é em linha reta do ponto representativo do setor até a borda do espaço mais próximo.",
+    "nome": "4.0-scb-indicadores-idade-fcu-bairros-grupos-400-800",
+    "png": "4.0-scb-indicadores-idade-fcu-bairros-grupos-400-800.png",
+    "svg": "4.0-scb-indicadores-idade-fcu-bairros-grupos-400-800.svg",
+    "titulo": "Nas Favelas e Comunidades Urbanas, mais gente vive acima de 400 m (52,6% contra 46,0% nos demais setores urbanos), mas menos acima de 800 m (14,8% contra 17,2%)"
+  },
+  "4.0-scb-indicadores-idade-fcu-bairros-ranking-bairros-acima-800": {
+    "alt": "Gráfico de barras horizontais partindo de zero com os 30 bairros de João Pessoa que têm moradores acima de 800 m de uma praça ou parque mapeado no OpenStreetMap, liderados por Mumbaba com 20.216 pessoas (100,0% do bairro); os 10 primeiros bairros reúnem 79,6% das 140.560 pessoas nessa condição.",
+    "legenda": "Pessoas por bairro residentes em setores censitários urbanos com moradores a mais de 800 m da praça ou parque mapeado no OpenStreetMap mais próximo. O limiar de 800 m e o destaque para os 10 primeiros bairros são convenções do trabalho. A distância é medida em linha reta do ponto representativo do setor até a borda do espaço mais próximo, e os 35 bairros sem pessoas acima de 800 m não aparecem.",
+    "nome": "4.0-scb-indicadores-idade-fcu-bairros-ranking-bairros-acima-800",
+    "png": "4.0-scb-indicadores-idade-fcu-bairros-ranking-bairros-acima-800.png",
+    "svg": "4.0-scb-indicadores-idade-fcu-bairros-ranking-bairros-acima-800.svg",
+    "titulo": "10 bairros reúnem 79,6% das pessoas que vivem acima de 800 m de uma praça ou parque mapeado no OpenStreetMap"
+  },
+  "5.0-scb-proximidade-por-renda-fcu-quintis-acima-800": {
+    "alt": "Gráfico de barras horizontais agrupadas em cinco quintis de renda do responsável no setor (do 1º no topo ao 5º na base), em eixo de 0% a 40% para o percentual acima de 800 m, com coluna à direita informando as pessoas na base de cada barra: 1º quintil: Favelas e Comunidades Urbanas com 15,3% (84.732 pessoas na base) e demais setores urbanos com 31,4% (81.332 pessoas na base); 2º quintil: Favelas e Comunidades Urbanas com 11,1% (22.980 pessoas na base) e demais setores urbanos com 32,4% (142.697 pessoas na base); 3º quintil: Favelas e Comunidades Urbanas com 20,6% (1.608 pessoas na base) e demais setores urbanos com 16,9% (164.342 pessoas na base); 4º quintil: Favelas e Comunidades Urbanas com 23,0% (656 pessoas na base) e demais setores urbanos com 7,3% (165.244 pessoas na base); 5º quintil: Favelas e Comunidades Urbanas com 0,0% (16 pessoas na base) e demais setores urbanos com 7,6% (165.966 pessoas na base).",
+    "legenda": "Percentual das pessoas de cada grupo (Favelas e Comunidades Urbanas e demais setores urbanos), dentro de cada quintil de renda, acima de 800 m até a praça ou parque mapeado no OpenStreetMap mais próximo, acompanhado da população na base de cada barra. Base: 829.573 pessoas em 1.707 setores com moradores e renda divulgada (ficam fora 37 setores com 3.814 pessoas por sigilo de renda e 30 setores sem moradores). Os cinco quintis reúnem cerca de um quinto das pessoas da base de renda, ordenadas pela renda média mensal do responsável no setor onde moram; o limiar de 800 m e a marcação de base pequena abaixo de 5% das pessoas do quintil são convenções do trabalho.",
+    "nome": "5.0-scb-proximidade-por-renda-fcu-quintis-acima-800",
+    "png": "5.0-scb-proximidade-por-renda-fcu-quintis-acima-800.png",
+    "svg": "5.0-scb-proximidade-por-renda-fcu-quintis-acima-800.svg",
+    "titulo": "Nos dois quintis de menor renda, o percentual acima de 800 m é menor nas Favelas e Comunidades Urbanas (15,3% e 11,1%) do que nos demais setores urbanos (31,4% e 32,4%)"
+  },
+  "5.0-scb-proximidade-por-renda-quintis-400-800": {
+    "alt": "Gráfico de halteres horizontais com cinco linhas ordenadas do 1º quintil (menor renda do responsável no setor, no topo) ao 5º quintil (maior renda, na base), em eixo de 0% a 60%. Em cada linha, um ponto cheio marca o percentual acima de 800 m, um ponto vazado marca o percentual acima de 400 m e um segmento fino liga os dois pontos: 1º quintil com 23,2% acima de 800 m e 56,6% acima de 400 m; 2º quintil com 29,4% acima de 800 m e 58,2% acima de 400 m; 3º quintil com 16,9% acima de 800 m e 51,8% acima de 400 m; 4º quintil com 7,3% acima de 800 m e 39,0% acima de 400 m; 5º quintil com 7,6% acima de 800 m e 27,8% acima de 400 m.",
+    "legenda": "Percentual das pessoas de cada quintil de renda residentes em setores censitários urbanos acima de 400 m e acima de 800 m até a praça ou parque mapeado no OpenStreetMap mais próximo. Base: 829.573 pessoas em 1.707 setores com moradores e renda divulgada (ficam fora 37 setores com 3.814 pessoas por sigilo de renda e 30 setores sem moradores). Os cinco quintis reúnem cerca de um quinto das pessoas, ordenadas pela renda média mensal do responsável no setor onde moram; a renda é a do setor, não a de cada família. Os limiares de 400 m e 800 m são convenções do trabalho, e a distância é medida em linha reta do ponto representativo do setor até a borda do espaço mais próximo.",
+    "nome": "5.0-scb-proximidade-por-renda-quintis-400-800",
+    "png": "5.0-scb-proximidade-por-renda-quintis-400-800.png",
+    "svg": "5.0-scb-proximidade-por-renda-quintis-400-800.svg",
+    "titulo": "Nos dois quintis de menor renda, 23,2% e 29,4% das pessoas vivem acima de 800 m de uma praça ou parque mapeado no OpenStreetMap; nos dois de maior renda, 7,3% e 7,6%"
+  },
+  "6.0-scb-equipamentos-mapeados-osm-barras-criterios-equipamento": {
+    "alt": "Três barras horizontais, em eixo de 0% a 100%, com a parcela da população a mais de 800 m, em linha reta, do espaço mais próximo que atende ao critério. Considerando todas as 224 praças e parques mapeados, a parcela é 16,9% (140.560 pessoas). Considerando os 51 espaços com ao menos um tipo de equipamento mapeado, é 49,0% (408.148 pessoas). Considerando os 19 espaços com dois ou mais tipos de equipamento mapeado, é 72,6% (604.677 pessoas). Base: 833.387 pessoas em 1.744 setores urbanos com moradores.",
+    "legenda": "Parcela da população a mais de 800 m, em linha reta, de uma praça ou parque mapeado no OpenStreetMap, segundo três regras de contagem de espaços: todos; aqueles com ao menos um tipo de equipamento mapeado; e aqueles com dois ou mais tipos. Base: 833.387 pessoas em 1.744 setores urbanos com moradores. A ausência de registro de equipamento no OpenStreetMap não implica ausência de equipamento.",
+    "nome": "6.0-scb-equipamentos-mapeados-osm-barras-criterios-equipamento",
+    "png": "6.0-scb-equipamentos-mapeados-osm-barras-criterios-equipamento.png",
+    "svg": "6.0-scb-equipamentos-mapeados-osm-barras-criterios-equipamento.svg",
+    "titulo": "Contando apenas os espaços com ao menos um tipo de equipamento mapeado, a parcela da população a mais de 800 m de uma praça ou parque passa de 16,9% para 49,0%; com dois ou mais tipos, para 72,6%"
+  },
+  "6.0-scb-equipamentos-mapeados-osm-heatmap-presenca-porte": {
+    "alt": "Grade em tons de um único verde, com 4 linhas, uma por tipo de equipamento mapeado, e 4 colunas: 3 grupos de tamanho por área (500 a menos de 2.500 m²; 2.500 a menos de 10.000 m²; 10.000 m² ou mais) e a coluna de todos os espaços. Quanto mais escura a célula, maior a proporção, em escala fixa de 0% a 50%. Quadra, campo ou equipamento de ginástica — 500 a menos de 2.500 m²: 7,8% (9 de 116); 2.500 a menos de 10.000 m²: 19,5% (16 de 82); 10.000 m² ou mais: 46,2% (12 de 26); todos os espaços: 16,5% (37 de 224). Parque infantil — 500 a menos de 2.500 m²: 8,6% (10 de 116); 2.500 a menos de 10.000 m²: 12,2% (10 de 82); 10.000 m² ou mais: 11,5% (3 de 26); todos os espaços: 10,3% (23 de 224). Banco — 500 a menos de 2.500 m²: 1,7% (2 de 116); 2.500 a menos de 10.000 m²: 6,1% (5 de 82); 10.000 m² ou mais: 15,4% (4 de 26); todos os espaços: 4,9% (11 de 224). Iluminação — 500 a menos de 2.500 m²: 0,0% (0 de 116); 2.500 a menos de 10.000 m²: 1,2% (1 de 82); 10.000 m² ou mais: 11,5% (3 de 26); todos os espaços: 1,8% (4 de 224).",
+    "legenda": "Proporção de praças e parques mapeados no OpenStreetMap que têm cada tipo de equipamento mapeado (parque infantil; quadra, campo ou equipamento de ginástica; banco; iluminação), por faixa de área do espaço (500 a menos de 2.500 m²; 2.500 a menos de 10.000 m²; 10.000 m² ou mais), e no conjunto dos 224 espaços. Um espaço pode ter mais de um tipo. A ausência de registro no OpenStreetMap não implica ausência de equipamento.",
+    "nome": "6.0-scb-equipamentos-mapeados-osm-heatmap-presenca-porte",
+    "png": "6.0-scb-equipamentos-mapeados-osm-heatmap-presenca-porte.png",
+    "svg": "6.0-scb-equipamentos-mapeados-osm-heatmap-presenca-porte.svg",
+    "titulo": "Em 3 dos 4 tipos de equipamento mapeado, a maior proporção de espaços com o tipo está entre os espaços de 10.000 m² ou mais"
+  }
+}

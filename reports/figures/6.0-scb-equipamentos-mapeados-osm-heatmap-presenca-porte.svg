@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="468pt" height="340.91625pt" viewBox="0 0 468 340.91625" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T19:06:06.621565</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 340.91625 
+L 468 340.91625 
+L 468 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="chave_caixa_0">
+   <path d="M 12.168 271.46825 
+L 35.208 271.46825 
+L 35.208 259.94825 
+L 12.168 259.94825 
+z
+" style="fill: #e6f2ea"/>
+  </g>
+  <g id="chave_caixa_1">
+   <path d="M 35.208 271.46825 
+L 58.248 271.46825 
+L 58.248 259.94825 
+L 35.208 259.94825 
+z
+" style="fill: #bdd4c7"/>
+  </g>
+  <g id="chave_caixa_2">
+   <path d="M 58.248 271.46825 
+L 81.288 271.46825 
+L 81.288 259.94825 
+L 58.248 259.94825 
+z
+" style="fill: #95b7a4"/>
+  </g>
+  <g id="chave_caixa_3">
+   <path d="M 81.288 271.46825 
+L 104.328 271.46825 
+L 104.328 259.94825 
+L 81.288 259.94825 
+z
+" style="fill: #6c9980"/>
+  </g>
+  <g id="chave_caixa_4">
+   <path d="M 104.328 271.46825 
+L 127.368 271.46825 
+L 127.368 259.94825 
+L 104.328 259.94825 
+z
+" style="fill: #447c5d"/>
+  </g>
+  <g id="chave_caixa_5">
+   <path d="M 127.368 271.46825 
+L 150.408 271.46825 
+L 150.408 259.94825 
+L 127.368 259.94825 
+z
+" style="fill: #1b5e3a"/>
+  </g>
+  <g id="celula_esporte_Local">
+   <path d="M 131.40675 130.7665 
+L 209.750063 130.7665 
+L 209.750063 97.6465 
+L 131.40675 97.6465 
+z
+" style="fill: #c6dbcf; stroke: #ffffff; stroke-linejoin: miter"/>
+  </g>
+  <g id="celula_esporte_de Bairro">
+   <path d="M 209.750063 130.7665 
+L 288.093375 130.7665 
+L 288.093375 97.6465 
+L 209.750063 97.6465 
+z
+" style="fill: #97b8a5; stroke: #ffffff; stroke-linejoin: miter"/>
+  </g>
+  <g id="celula_esporte_Parque">
+   <path d="M 288.093375 130.7665 
+L 366.436688 130.7665 
+L 366.436688 97.6465 
+L 288.093375 97.6465 
+z
+" style="fill: #2b6948; stroke: #ffffff; stroke-linejoin: miter"/>
+  </g>
+  <g id="celula_esporte_Total">
+   <path d="M 377.956687 130.7665 
+L 456.3 130.7665 
+L 456.3 97.6465 
+L 377.956687 97.6465 
+z
+" style="fill: #a3c1b0; stroke: #ffffff; stroke-linejoin: miter"/>
+  </g>
+  <g id="celula_infantil_Local">
+   <path d="M 131.40675 163.8865 
+L 209.750063 163.8865 
+L 209.750063 130.7665 
+L 131.40675 130.7665 
+z
+" style="fill: #c3d8cc; stroke: #ffffff; stroke-linejoin: miter"/>
+  </g>
+  <g id="celula_infantil_de Bairro">
+   <path d="M 209.750063 163.8865 
+L 288.093375 163.8865 
+L 288.093375 130.7665 
+L 209.750063 130.7665 
+z
+" style="fill: #b4cebf; stroke: #ffffff; stroke-linejoin: miter"/>
+  </g>
+  <g id="celula_infantil_Parque">
+   <path d="M 288.093375 163.8865 
+L 366.436688 163.8865 
+L 366.436688 130.7665 
+L 288.093375 130.7665 
+z
+" style="fill: #b7d0c1; stroke: #ffffff; stroke-linejoin: miter"/>
+  </g>
+  <g id="celula_infantil_Total">
+   <path d="M 377.956687 163.8865 
+L 456.3 163.8865 
+L 456.3 130.7665 
+L 377.956687 130.7665 
+z
+" style="fill: #bcd4c6; stroke: #ffffff; stroke-linejoin: miter"/>
+  </g>
+  <g id="celula_permanencia_Local">
+   <path d="M 131.40675 197.0065 
+L 209.750063 197.0065 
+L 209.750063 163.8865 
+L 131.40675 163.8865 
+z
+" style="fill: #dfede4; stroke: #ffffff; stroke-linejoin: miter"/>
+  </g>
+  <g id="celula_permanencia_de Bairro">
+   <path d="M 209.750063 197.0065 
+L 288.093375 197.0065 
+L 288.093375 163.8865 
+L 209.750063 163.8865 
+z
+" style="fill: #cde0d5; stroke: #ffffff; stroke-linejoin: miter"/>
+  </g>
+  <g id="celula_permanencia_Parque">
+   <path d="M 288.093375 197.0065 
+L 366.436688 197.0065 
+L 366.436688 163.8865 
+L 288.093375 163.8865 
+z
+" style="fill: #a8c4b4; stroke: #ffffff; stroke-linejoin: miter"/>
+  </g>
+  <g id="celula_permanencia_Total">
+   <path d="M 377.956687 197.0065 
+L 456.3 197.0065 
+L 456.3 163.8865 
+L 377.956687 163.8865 
+z
+" style="fill: #d2e3d9; stroke: #ffffff; stroke-linejoin: miter"/>
+  </g>
+  <g id="celula_iluminacao_Local">
+   <path d="M 131.40675 230.1265 
+L 209.750063 230.1265 
+L 209.750063 197.0065 
+L 131.40675 197.0065 
+z
+" style="fill: #e6f2ea; stroke: #ffffff; stroke-linejoin: miter"/>
+  </g>
+  <g id="celula_iluminacao_de Bairro">
+   <path d="M 209.750063 230.1265 
+L 288.093375 230.1265 
+L 288.093375 197.0065 
+L 209.750063 197.0065 
+z
+" style="fill: #e1eee6; stroke: #ffffff; stroke-linejoin: miter"/>
+  </g>
+  <g id="celula_iluminacao_Parque">
+   <path d="M 288.093375 230.1265 
+L 366.436688 230.1265 
+L 366.436688 197.0065 
+L 288.093375 197.0065 
+z
+" style="fill: #b7d0c1; stroke: #ffffff; stroke-linejoin: miter"/>
+  </g>
+  <g id="celula_iluminacao_Total">
+   <path d="M 377.956687 230.1265 
+L 456.3 230.1265 
+L 456.3 197.0065 
+L 377.956687 197.0065 
+z
+" style="fill: #dfede4; stroke: #ffffff; stroke-linejoin: miter"/>
+  </g>
+  <g id="linha_grupo_tamanho">
+   <path d="M 131.40675 63.3825 
+L 366.436688 63.3825 
+" style="fill: none; stroke: #555555; stroke-width: 0.6; stroke-linecap: square"/>
+  </g>
+  <g id="separador_total">
+   <path d="M 372.196687 230.1265 
+L 372.196687 51.12 
+" style="fill: none; stroke: #555555; stroke-width: 0.6; stroke-linecap: square"/>
+  </g>
+  <g id="rodape">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #333333" x="12.168" y="331.50825" transform="rotate(-0 12.168 331.50825)">Fonte: OpenStreetMap, 2026-11-03. Variável: área do espaço em m².</text>
+  </g>
+  <g id="nota">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; fill: #333333" transform="translate(12.168 302.26775)">Um espaço pode ter mais de um tipo, por isso as linhas não se somam; quadra com iluminação mapeada contabiliza dois tipos.</text>
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; fill: #333333" transform="translate(12.168 310.42825)">Considera-se o equipamento no interior do espaço ou a até 15 m de sua borda (iluminação: apenas no interior). Os limites de</text>
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; fill: #333333" transform="translate(12.168 318.50025)">tamanho são convenções do trabalho. A ausência de registro no OpenStreetMap não implica ausência de equipamento.</text>
+  </g>
+  <g id="chave_valor_0">
+   <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="23.688" y="279.43625" transform="rotate(-0 23.688 279.43625)">0%</text>
+  </g>
+  <g id="chave_valor_1">
+   <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="46.728" y="279.43625" transform="rotate(-0 46.728 279.43625)">10%</text>
+  </g>
+  <g id="chave_valor_2">
+   <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="69.768" y="279.43625" transform="rotate(-0 69.768 279.43625)">20%</text>
+  </g>
+  <g id="chave_valor_3">
+   <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="92.808" y="279.43625" transform="rotate(-0 92.808 279.43625)">30%</text>
+  </g>
+  <g id="chave_valor_4">
+   <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="115.848" y="279.43625" transform="rotate(-0 115.848 279.43625)">40%</text>
+  </g>
+  <g id="chave_valor_5">
+   <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="138.888" y="279.43625" transform="rotate(-0 138.888 279.43625)">50%</text>
+  </g>
+  <g id="chave_titulo">
+   <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #333333" x="12.168" y="254.82025" transform="rotate(-0 12.168 254.82025)">Proporção dos espaços da coluna que têm o tipo de equipamento mapeado</text>
+  </g>
+  <g id="rotulo_esporte">
+   <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; fill: #333333" transform="translate(12.168 111.809633)">Quadra, campo ou</text>
+   <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; fill: #333333" transform="translate(12.168 120.369133)">equipamento de ginástica</text>
+  </g>
+  <g id="rotulo_infantil">
+   <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #333333" x="12.168" y="149.226117" transform="rotate(-0 12.168 149.226117)">Parque infantil</text>
+  </g>
+  <g id="rotulo_permanencia">
+   <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #333333" x="12.168" y="182.33775" transform="rotate(-0 12.168 182.33775)">Banco</text>
+  </g>
+  <g id="rotulo_iluminacao">
+   <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #333333" x="12.168" y="215.45775" transform="rotate(-0 12.168 215.45775)">Iluminação</text>
+  </g>
+  <g id="cab_rotulos">
+   <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #333333" x="12.168" y="91.0785" transform="rotate(-0 12.168 91.0785)">Tipo de equipamento mapeado</text>
+  </g>
+  <g id="pct_esporte_Local">
+   <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="170.578406" y="110.9575" transform="rotate(-0 170.578406 110.9575)">7,8%</text>
+  </g>
+  <g id="n_esporte_Local">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="170.578406" y="120.7905" transform="rotate(-0 170.578406 120.7905)">9 de 116</text>
+  </g>
+  <g id="pct_esporte_de Bairro">
+   <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="248.921719" y="110.9575" transform="rotate(-0 248.921719 110.9575)">19,5%</text>
+  </g>
+  <g id="n_esporte_de Bairro">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="248.921719" y="120.7905" transform="rotate(-0 248.921719 120.7905)">16 de 82</text>
+  </g>
+  <g id="pct_esporte_Parque">
+   <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #ffffff" x="327.265031" y="110.9575" transform="rotate(-0 327.265031 110.9575)">46,2%</text>
+  </g>
+  <g id="n_esporte_Parque">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #ffffff" x="327.265031" y="120.7905" transform="rotate(-0 327.265031 120.7905)">12 de 26</text>
+  </g>
+  <g id="pct_esporte_Total">
+   <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="417.128344" y="110.9575" transform="rotate(-0 417.128344 110.9575)">16,5%</text>
+  </g>
+  <g id="n_esporte_Total">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="417.128344" y="120.7905" transform="rotate(-0 417.128344 120.7905)">37 de 224</text>
+  </g>
+  <g id="pct_infantil_Local">
+   <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="170.578406" y="144.0775" transform="rotate(-0 170.578406 144.0775)">8,6%</text>
+  </g>
+  <g id="n_infantil_Local">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="170.578406" y="153.9105" transform="rotate(-0 170.578406 153.9105)">10 de 116</text>
+  </g>
+  <g id="pct_infantil_de Bairro">
+   <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="248.921719" y="144.0775" transform="rotate(-0 248.921719 144.0775)">12,2%</text>
+  </g>
+  <g id="n_infantil_de Bairro">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="248.921719" y="153.9105" transform="rotate(-0 248.921719 153.9105)">10 de 82</text>
+  </g>
+  <g id="pct_infantil_Parque">
+   <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="327.265031" y="144.0775" transform="rotate(-0 327.265031 144.0775)">11,5%</text>
+  </g>
+  <g id="n_infantil_Parque">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="327.265031" y="153.9105" transform="rotate(-0 327.265031 153.9105)">3 de 26</text>
+  </g>
+  <g id="pct_infantil_Total">
+   <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="417.128344" y="144.0775" transform="rotate(-0 417.128344 144.0775)">10,3%</text>
+  </g>
+  <g id="n_infantil_Total">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="417.128344" y="153.9105" transform="rotate(-0 417.128344 153.9105)">23 de 224</text>
+  </g>
+  <g id="pct_permanencia_Local">
+   <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="170.578406" y="177.1975" transform="rotate(-0 170.578406 177.1975)">1,7%</text>
+  </g>
+  <g id="n_permanencia_Local">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="170.578406" y="187.0305" transform="rotate(-0 170.578406 187.0305)">2 de 116</text>
+  </g>
+  <g id="pct_permanencia_de Bairro">
+   <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="248.921719" y="177.1975" transform="rotate(-0 248.921719 177.1975)">6,1%</text>
+  </g>
+  <g id="n_permanencia_de Bairro">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="248.921719" y="187.0305" transform="rotate(-0 248.921719 187.0305)">5 de 82</text>
+  </g>
+  <g id="pct_permanencia_Parque">
+   <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="327.265031" y="177.1975" transform="rotate(-0 327.265031 177.1975)">15,4%</text>
+  </g>
+  <g id="n_permanencia_Parque">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="327.265031" y="187.0305" transform="rotate(-0 327.265031 187.0305)">4 de 26</text>
+  </g>
+  <g id="pct_permanencia_Total">
+   <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="417.128344" y="177.1975" transform="rotate(-0 417.128344 177.1975)">4,9%</text>
+  </g>
+  <g id="n_permanencia_Total">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="417.128344" y="187.0305" transform="rotate(-0 417.128344 187.0305)">11 de 224</text>
+  </g>
+  <g id="pct_iluminacao_Local">
+   <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="170.578406" y="210.3175" transform="rotate(-0 170.578406 210.3175)">0,0%</text>
+  </g>
+  <g id="n_iluminacao_Local">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="170.578406" y="220.1505" transform="rotate(-0 170.578406 220.1505)">0 de 116</text>
+  </g>
+  <g id="pct_iluminacao_de Bairro">
+   <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="248.921719" y="210.3175" transform="rotate(-0 248.921719 210.3175)">1,2%</text>
+  </g>
+  <g id="n_iluminacao_de Bairro">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="248.921719" y="220.1505" transform="rotate(-0 248.921719 220.1505)">1 de 82</text>
+  </g>
+  <g id="pct_iluminacao_Parque">
+   <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="327.265031" y="210.3175" transform="rotate(-0 327.265031 210.3175)">11,5%</text>
+  </g>
+  <g id="n_iluminacao_Parque">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="327.265031" y="220.1505" transform="rotate(-0 327.265031 220.1505)">3 de 26</text>
+  </g>
+  <g id="pct_iluminacao_Total">
+   <text style="font-size: 9px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="417.128344" y="210.3175" transform="rotate(-0 417.128344 210.3175)">1,8%</text>
+  </g>
+  <g id="n_iluminacao_Total">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle" x="417.128344" y="220.1505" transform="rotate(-0 417.128344 220.1505)">4 de 224</text>
+  </g>
+  <g id="cab_n_Local">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="170.578406" y="91.1185" transform="rotate(-0 170.578406 91.1185)">116 espaços</text>
+  </g>
+  <g id="cab_n_de Bairro">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="248.921719" y="91.1185" transform="rotate(-0 248.921719 91.1185)">82 espaços</text>
+  </g>
+  <g id="cab_n_Parque">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="327.265031" y="91.1185" transform="rotate(-0 327.265031 91.1185)">26 espaços</text>
+  </g>
+  <g id="cab_n_Total">
+   <text style="font-style: italic; font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="417.128344" y="91.1185" transform="rotate(-0 417.128344 91.1185)">224 espaços</text>
+  </g>
+  <g id="cab_col_Local">
+   <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; fill: #333333" transform="translate(143.562156 72.7905)">500 a menos de</text>
+   <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; fill: #333333" transform="translate(155.846531 80.8465)">2.500 m²</text>
+  </g>
+  <g id="cab_col_de Bairro">
+   <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; fill: #333333" transform="translate(218.905469 72.7905)">2.500 a menos de</text>
+   <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; fill: #333333" transform="translate(232.189844 80.8465)">10.000 m²</text>
+  </g>
+  <g id="cab_col_Parque">
+   <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="327.265031" y="80.8465" transform="rotate(-0 327.265031 80.8465)">10.000 m² ou mais</text>
+  </g>
+  <g id="cab_col_Total">
+   <text style="font-size: 8px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="417.128344" y="80.8465" transform="rotate(-0 417.128344 80.8465)">Todos os espaços</text>
+  </g>
+  <g id="cab_grupo_tamanho">
+   <text style="font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: middle; fill: #333333" x="248.921719" y="58.114" transform="rotate(-0 248.921719 58.114)">Tamanho do espaço (área)</text>
+  </g>
+  <g id="subtitulo">
+   <text style="font-style: italic; font-size: 8.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; text-anchor: start; fill: #333333" x="12.168" y="38.694" transform="rotate(-0 12.168 38.694)">Base: 224 praças e parques mapeados no OpenStreetMap</text>
+  </g>
+  <g id="titulo">
+   <text style="font-size: 9.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; fill: #333333" transform="translate(12.168 15.124)">Em 3 dos 4 tipos de equipamento mapeado, a maior proporção de espaços com o tipo</text>
+   <text style="font-size: 9.5px; font-family: 'TeX Gyre Pagella', 'P052', 'STIXGeneral', serif; fill: #333333" transform="translate(12.168 24.6905)">está entre os espaços de 10.000 m² ou mais</text>
+  </g>
+ </g>
+</svg>
