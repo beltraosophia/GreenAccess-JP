@@ -7,9 +7,11 @@ const ESTILO_VERSAO = 8;
 const LARGURA_CONTORNO_CIRCULO = 0.5;
 const LARGURA_LINHA_LIMITE = 1;
 const LARGURA_LINHA_FCU = 1;
+const LARGURA_HALO_FCU = 2;
 const LARGURA_CONTORNO_ESPACO = 1;
 const MARGEM_ENQUADRAMENTO = 20;
-const BASE_ZOOM = 2;
+// Fator de multiplicação do raio dos círculos a cada nível de zoom.
+const FATOR_CRESCIMENTO_ZOOM = 1.5;
 const ZOOM_MIN_INTERP = 0;
 const ZOOM_MAX_INTERP = 22;
 const PASSOS_ESCALA = [1, 2, 5];
@@ -33,6 +35,7 @@ const COR_LIMITE = "#707070";
 const COR_ESPACO_ATIVO = "#1B5E3A";
 const COR_ESPACO_INATIVO = "#E6F2EA";
 const COR_FCU = "#333333";
+const COR_HALO_FCU = "#FFFFFF";
 const COR_CONTORNO_CIRCULO = "#FFFFFF";
 const COR_FAIXA_CURTA = "#F3D9C9";
 const COR_FAIXA_MEDIA = "#D98F6B";
@@ -217,12 +220,12 @@ function expressaoCorEspacos(minTipos) {
 
 // Constrói a expressão de raio proporcional à raiz quadrada da população e escalada por zoom.
 function expressaoRaioCirculo(maxPessoas, raioMaxInicial, zoomInicial) {
-    const fatorMin = raioMaxInicial * Math.pow(BASE_ZOOM, ZOOM_MIN_INTERP - zoomInicial);
-    const fatorMax = raioMaxInicial * Math.pow(BASE_ZOOM, ZOOM_MAX_INTERP - zoomInicial);
+    const fatorMin = raioMaxInicial * Math.pow(FATOR_CRESCIMENTO_ZOOM, ZOOM_MIN_INTERP - zoomInicial);
+    const fatorMax = raioMaxInicial * Math.pow(FATOR_CRESCIMENTO_ZOOM, ZOOM_MAX_INTERP - zoomInicial);
     const raizRelativa = ["sqrt", ["/", ["coalesce", ["get", "pessoas"], 0], maxPessoas]];
     return [
         "interpolate",
-        ["exponential", BASE_ZOOM],
+        ["exponential", FATOR_CRESCIMENTO_ZOOM],
         ["zoom"],
         ZOOM_MIN_INTERP, ["*", raizRelativa, fatorMin],
         ZOOM_MAX_INTERP, ["*", raizRelativa, fatorMax]
@@ -289,18 +292,6 @@ function criarEstiloMapa(dados, conv) {
                 }
             },
             {
-                id: "contorno-fcu",
-                type: "line",
-                source: "contorno-fcu",
-                layout: {
-                    visibility: "none"
-                },
-                paint: {
-                    "line-color": COR_FCU,
-                    "line-width": LARGURA_LINHA_FCU
-                }
-            },
-            {
                 id: "setores-circulos",
                 type: "circle",
                 source: "pontos-setores",
@@ -315,6 +306,30 @@ function criarEstiloMapa(dados, conv) {
                     "circle-stroke-opacity": OPACIDADE_TOTAL,
                     "circle-color": expressaoCorFaixa("faixa", conv),
                     "circle-radius": 0
+                }
+            },
+            {
+                id: "contorno-fcu-halo",
+                type: "line",
+                source: "contorno-fcu",
+                layout: {
+                    visibility: "none"
+                },
+                paint: {
+                    "line-color": COR_HALO_FCU,
+                    "line-width": LARGURA_HALO_FCU
+                }
+            },
+            {
+                id: "contorno-fcu",
+                type: "line",
+                source: "contorno-fcu",
+                layout: {
+                    visibility: "none"
+                },
+                paint: {
+                    "line-color": COR_FCU,
+                    "line-width": LARGURA_LINHA_FCU
                 }
             }
         ]
@@ -535,7 +550,7 @@ function atualizarChaveTamanho(blocoTamanhoEl, valoresChave, maxPessoas, raioMax
     const linha = document.createElement("div");
     linha.className = "mapa-chave-tamanho";
 
-    const escalaZoom = Math.pow(BASE_ZOOM, zoomAtual - zoomInicial);
+    const escalaZoom = Math.pow(FATOR_CRESCIMENTO_ZOOM, zoomAtual - zoomInicial);
     for (const valor of valoresChave) {
         const raio = raioMaxInicial * Math.sqrt(valor / maxPessoas) * escalaZoom;
         const diametro = Math.max(2 * raio, 1);
@@ -670,11 +685,13 @@ function aplicarVisao(map, resumoDados, conv, estado, elementos) {
         map.setPaintProperty("setores-circulos", "circle-color", expressaoCorFaixa("faixa", conv));
         map.setPaintProperty("espacos", "fill-color", expressaoCorEspacos(null));
         map.setLayoutProperty("espacos-contorno", "visibility", "none");
+        map.setLayoutProperty("contorno-fcu-halo", "visibility", "none");
         map.setLayoutProperty("contorno-fcu", "visibility", "none");
     } else if (estado.visao === "renda") {
         map.setPaintProperty("setores-circulos", "circle-color", expressaoCorRenda(conv));
         map.setPaintProperty("espacos", "fill-color", expressaoCorEspacos(null));
         map.setLayoutProperty("espacos-contorno", "visibility", "none");
+        map.setLayoutProperty("contorno-fcu-halo", "visibility", "visible");
         map.setLayoutProperty("contorno-fcu", "visibility", "visible");
     } else {
         const ehDois = estado.leituraEquip === "dois";
@@ -684,6 +701,7 @@ function aplicarVisao(map, resumoDados, conv, estado, elementos) {
         map.setPaintProperty("espacos", "fill-color", expressaoCorEspacos(minTipos));
         map.setFilter("espacos-contorno", ["<", ["coalesce", ["get", "tipos"], 0], minTipos]);
         map.setLayoutProperty("espacos-contorno", "visibility", "visible");
+        map.setLayoutProperty("contorno-fcu-halo", "visibility", "none");
         map.setLayoutProperty("contorno-fcu", "visibility", "none");
     }
 
