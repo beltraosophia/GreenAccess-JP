@@ -1,0 +1,13 @@
+Biblioteca: Tufte CSS (edwardtufte/tufte-css)
+Commit (gh-pages): b5d7b7bbe5ce9c4c50fcfad4f19ee3646cfd7ae1
+URL base: https://raw.githubusercontent.com/edwardtufte/tufte-css/b5d7b7bbe5ce9c4c50fcfad4f19ee3646cfd7ae1/
+Data de referência: 2026-12-05
+Licença: MIT (preservada em docs/vendor/LICENSE)
+
+Arquivos e somas SHA-256:
+4ca43dfac57225714c8d903a6e59e44b25fe6424db90240a7c378bd80991765c  docs/vendor/tufte.css
+d294f2ac36f471639ce17b077558bf24ded8790a27834ac4c8ec376e93c5e27b  docs/vendor/LICENSE
+be0f2c061cd8c57b38b5edd8c03dac72ca7d87fb5c3f7f5c32ed72dede39a601  docs/vendor/et-book/et-book-roman-line-figures/et-book-roman-line-figures.woff
+e5bae09f1cb8391fcd35b903fefd306d5294456872af87674b376fa897ded416  docs/vendor/et-book/et-book-display-italic-old-style-figures/et-book-display-italic-old-style-figures.woff
+ea6efd96090dc2d0be0a826d1f2b79b07ca9af21f6483f2f96694b761d669ddc  docs/vendor/et-book/et-book-bold-line-figures/et-book-bold-line-figures.woff
+58d154747bfa14725671c667c034066242c19039b9e90180ef46ca5c984a1b05  docs/vendor/et-book/et-book-roman-old-style-figures/et-book-roman-old-style-figures.woff

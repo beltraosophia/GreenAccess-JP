@@ -3,13 +3,247 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
   <title>GreenAccess-JP — Proximidade a praças e parques em João Pessoa</title>
+  <link rel="stylesheet" href="vendor/tufte.css">
+  <link rel="stylesheet" href="pagina.css">
+  <script defer src="pagina.js"></script>
 </head>
 <body>
-  <main>
+  <header class="cabecalho-pagina">
+    <img class="logo-ftl" src="assets/Future_Tech_Leaders3-01.png" alt="Logo do programa Future Tech Leaders">
     <h1>GreenAccess-JP</h1>
-    <p>Proximidade da população urbana de João Pessoa (Censo 2022 / IBGE) a praças e parques mapeados no OpenStreetMap.</p>
+    <p class="subtitle">Proximidade da população urbana de João Pessoa a praças e parques mapeados no OpenStreetMap</p>
+    <p class="autoria">Sophia de Carvalho Beltrão, Space Tech Bootcamp 2026</p>
+    <nav class="navegacao-secoes" aria-label="Seções da página">
+      <a href="#resumo">Resumo</a>
+      <a href="#proximidade">Proximidade</a>
+      <a href="#renda">Renda</a>
+      <a href="#equipamentos">Equipamentos</a>
+      <a href="#secao-mapa">Mapa</a>
+      <a href="#ranking-de-bairros">Ranking de bairros</a>
+      <a href="#metodo-e-limitacoes">Método e limitações</a>
+      <a href="#dados-e-como-reproduzir">Dados e como reproduzir</a>
+    </nav>
+  </header>
+
+  <main>
+    <p id="erro-dados" class="erro-dados" role="alert" hidden></p>
+
+    <article>
+      <section id="resumo">
+        <h2>Resumo</h2>
+        <p>Este estudo mede a distância em linha reta da população urbana de João Pessoa até a praça ou parque mapeado no OpenStreetMap mais próximo.<label for="sn-definicao-resumo" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-definicao-resumo" class="margin-toggle"><span class="sidenote">A medição considera a menor distância entre um ponto representativo do setor censitário urbano com moradores e a borda do espaço mapeado com área mínima definida pelo trabalho.</span></p>
+
+        <div class="grade-destaques">
+          <div class="destaque destaque-verde">
+            <p class="destaque-rotulo">População a até <span data-valor="conv.limiar_curto">—</span></p>
+            <p class="destaque-valor" data-valor="faixas.ate_curto.pct">—</p>
+            <p class="destaque-base"><span data-valor="faixas.ate_curto.pessoas">—</span> pessoas, <span data-valor="base.frase">—</span></p>
+          </div>
+          <div class="destaque destaque-suave">
+            <p class="destaque-rotulo">População acima de <span data-valor="conv.limiar_curto">—</span></p>
+            <p class="destaque-valor" data-valor="acima.curto.pct">—</p>
+            <p class="destaque-base"><span data-valor="acima.curto.pessoas">—</span> pessoas, <span data-valor="base.frase">—</span></p>
+          </div>
+          <div class="destaque">
+            <p class="destaque-rotulo">População acima de <span data-valor="conv.limiar_longo">—</span></p>
+            <p class="destaque-valor" data-valor="acima.longo.pct">—</p>
+            <p class="destaque-base"><span data-valor="acima.longo.pessoas">—</span> pessoas, <span data-valor="base.frase">—</span></p>
+          </div>
+          <div class="destaque destaque-verde">
+            <p class="destaque-rotulo">Espaços mapeados no inventário</p>
+            <p class="destaque-valor" data-valor="base.espacos">—</p>
+            <p class="destaque-base">Área mínima de <span data-valor="conv.area_minima">—</span>; base urbana com <span data-valor="base.setores_urbanos">—</span> setores (<span data-valor="base.setores_sem_moradores">—</span> sem moradores)</p>
+          </div>
+        </div>
+
+        <p>As convenções de distância adotadas são <span data-valor="conv.limiar_curto">—</span> e <span data-valor="conv.limiar_longo">—</span>, com faixas de área de <span data-valor="conv.faixas_area">—</span> e faixa de <span data-valor="conv.faixa_equipamentos">—</span> ao redor de cada espaço para associar equipamentos.</p>
+      </section>
+
+      <section id="proximidade">
+        <h2>Proximidade</h2>
+        <p>Na base populacional (<span data-valor="base.frase">—</span>), <span data-valor="faixas.ate_curto.pct">—</span> (<span data-valor="faixas.ate_curto.pessoas">—</span> pessoas) vivem a até <span data-valor="conv.limiar_curto">—</span> de um espaço mapeado, <span data-valor="faixas.intermediaria.pct">—</span> (<span data-valor="faixas.intermediaria.pessoas">—</span> pessoas) ficam entre <span data-valor="conv.limiar_curto">—</span> e <span data-valor="conv.limiar_longo">—</span>, e <span data-valor="faixas.acima_longo.pct">—</span> (<span data-valor="faixas.acima_longo.pessoas">—</span> pessoas) ficam acima de <span data-valor="conv.limiar_longo">—</span>.</p>
+
+        <div class="tabela-envoltorio">
+          <table class="tabela-dados">
+            <caption>Distribuição da população e dos setores urbanos com moradores por faixa de distância</caption>
+            <thead>
+              <tr>
+                <th>Faixa de distância</th>
+                <th class="num">Pessoas</th>
+                <th class="num">Parcela da base</th>
+                <th class="num">Setores</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-faixas"></tbody>
+          </table>
+        </div>
+
+        <p>Nos recortes por grupo, Favelas e Comunidades Urbanas apresentam <span data-valor="recortes.fcu.pct_curto">—</span> acima de <span data-valor="conv.limiar_curto">—</span> e <span data-valor="recortes.fcu.pct_longo">—</span> acima de <span data-valor="conv.limiar_longo">—</span> (<span data-valor="recortes.fcu.base">—</span>), enquanto os demais setores urbanos registram <span data-valor="recortes.demais.pct_curto">—</span> e <span data-valor="recortes.demais.pct_longo">—</span> (<span data-valor="recortes.demais.base">—</span>).<label for="sn-sigilo-idade" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-sigilo-idade" class="margin-toggle"><span class="sidenote">Os recortes etários excluem setores sob sigilo estatístico do próprio grupo: na faixa infantil a parcela acima do maior limiar é de <span data-valor="recortes.criancas.pct_longo">—</span> (<span data-valor="recortes.criancas.base">—</span>), e entre pessoas idosas é de <span data-valor="recortes.idosos.pct_longo">—</span> (<span data-valor="recortes.idosos.base">—</span>).</span></p>
+
+        <div class="tabela-envoltorio">
+          <table class="tabela-dados">
+            <caption>Parcela acima dos dois limiares segundo grupos populacionais e territoriais</caption>
+            <thead>
+              <tr>
+                <th>Recorte</th>
+                <th>Base</th>
+                <th class="num">Acima do menor limiar</th>
+                <th class="num">Acima do maior limiar</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-recortes"></tbody>
+          </table>
+        </div>
+
+        <p>As figuras desta seção mostram as faixas populacionais, os recortes territoriais, a distribuição por limiares adicionais e a concentração por bairros.</p>
+        <div class="galeria-figuras" data-secao="proximidade"></div>
+      </section>
+
+      <section id="renda">
+        <h2>Renda</h2>
+        <p>A análise de renda cobre <span data-valor="renda.base_frase">—</span> com informação divulgada pelo Censo; a mediana ponderada da renda média mensal do responsável pelo domicílio no setor é de <span data-valor="renda.mediana">—</span>.<label for="sn-renda-setor" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-renda-setor" class="margin-toggle"><span class="sidenote">Ficam fora dessa base <span data-valor="renda.sigilo_setores">—</span> setores (<span data-valor="renda.sigilo_pessoas">—</span> pessoas) sob sigilo de renda e <span data-valor="renda.sem_moradores_setores">—</span> setores sem moradores, tratados como sem dado de renda, nunca como zero. A renda representa a média do setor censitário, e não a de famílias individuais.</span></p>
+
+        <p>Nos dois quintis de menor renda, a parcela acima de <span data-valor="conv.limiar_longo">—</span> é de <span data-valor="renda.q_primeiro.pct_longo">—</span> no primeiro quintil e <span data-valor="renda.q_segundo.pct_longo">—</span> no segundo; nos dois quintis de maior renda, cai para <span data-valor="renda.q_penultimo.pct_longo">—</span> e <span data-valor="renda.q_ultimo.pct_longo">—</span>.</p>
+
+        <div class="tabela-envoltorio">
+          <table class="tabela-dados">
+            <caption>Proximidade por quintil da renda média mensal do responsável no setor</caption>
+            <thead>
+              <tr>
+                <th>Quintil</th>
+                <th>Faixa de renda do setor</th>
+                <th>Base</th>
+                <th class="num">Acima do menor limiar</th>
+                <th class="num">Acima do maior limiar</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-quintis"></tbody>
+          </table>
+        </div>
+
+        <p>Cruzando a posição em relação à mediana de renda e ao limiar de <span data-valor="conv.limiar_longo">—</span>, o grupo abaixo da mediana e acima dessa distância reúne <span data-valor="renda.matriz.abaixo_acima_pessoas">—</span> pessoas (<span data-valor="renda.matriz.abaixo_acima_pct">—</span> da base de renda, em <span data-valor="renda.matriz.abaixo_acima_setores">—</span> setores), ante <span data-valor="renda.matriz.acima_acima_pessoas">—</span> pessoas (<span data-valor="renda.matriz.acima_acima_pct">—</span>, em <span data-valor="renda.matriz.acima_acima_setores">—</span> setores) com renda na mediana ou acima.</p>
+
+        <div class="tabela-envoltorio">
+          <table class="tabela-dados">
+            <caption>Distribuição conjunta por posição na mediana de renda e distância</caption>
+            <thead>
+              <tr>
+                <th>Combinação</th>
+                <th class="num">Pessoas</th>
+                <th class="num">Parcela da base</th>
+                <th class="num">Setores</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-matriz-renda"></tbody>
+          </table>
+        </div>
+
+        <div class="tabela-envoltorio">
+          <table class="tabela-dados">
+            <caption>Parcela acima do maior limiar por quintil de renda: Favelas e Comunidades Urbanas e demais setores</caption>
+            <thead>
+              <tr>
+                <th>Quintil</th>
+                <th class="num">Favelas e Comunidades Urbanas</th>
+                <th class="num">Demais setores urbanos</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-fcu-quintil"></tbody>
+          </table>
+        </div>
+
+        <div class="galeria-figuras" data-secao="renda"></div>
+      </section>
+
+      <section id="equipamentos">
+        <h2>Equipamentos</h2>
+        <p>Dos <span data-valor="base.espacos">—</span> espaços mapeados, <span data-valor="equip.ao_menos_um.espacos">—</span> (<span data-valor="equip.ao_menos_um.pct_espacos">—</span>) têm ao menos um tipo de equipamento registrado no OpenStreetMap dentro do polígono ou na faixa de <span data-valor="conv.faixa_equipamentos">—</span> ao redor, e <span data-valor="equip.dois_ou_mais.espacos">—</span> (<span data-valor="equip.dois_ou_mais.pct_espacos">—</span>) têm dois ou mais tipos.<label for="sn-ausencia-osm" class="margin-toggle sidenote-number"></label><input type="checkbox" id="sn-ausencia-osm" class="margin-toggle"><span class="sidenote">A ausência de registro no OpenStreetMap indica apenas falta de mapeamento na base, não ausência física de equipamento no local.</span></p>
+
+        <p>Ao restringir a contagem aos espaços com ao menos um tipo de equipamento mapeado, a parcela da população acima de <span data-valor="conv.limiar_longo">—</span> passa para <span data-valor="equip.leitura_um.pct_longo">—</span> (<span data-valor="equip.leitura_um.pessoas_longo">—</span> pessoas, <span data-valor="base.frase">—</span>); restringindo a dois ou mais tipos, chega a <span data-valor="equip.leitura_dois.pct_longo">—</span> (<span data-valor="equip.leitura_dois.pessoas_longo">—</span> pessoas, <span data-valor="base.frase">—</span>).</p>
+
+        <div class="tabela-envoltorio">
+          <table class="tabela-dados">
+            <caption>População acima dos limiares segundo a exigência de equipamentos mapeados (<span data-valor="base.frase">—</span>)</caption>
+            <thead>
+              <tr>
+                <th>Conjunto considerado</th>
+                <th class="num">Acima do menor limiar</th>
+                <th class="num">Acima do maior limiar</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-leituras-equip"></tbody>
+          </table>
+        </div>
+
+        <div class="tabela-envoltorio">
+          <table class="tabela-dados">
+            <caption>Registros baixados e associados aos espaços do inventário por tipo de equipamento</caption>
+            <thead>
+              <tr>
+                <th>Tipo de equipamento</th>
+                <th class="num">Registros baixados</th>
+                <th class="num">Espaços associados</th>
+                <th class="num">Pares espaço-equipamento</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-funil-equip"></tbody>
+          </table>
+        </div>
+
+        <div class="galeria-figuras" data-secao="equipamentos"></div>
+      </section>
+
+      <section id="secao-mapa">
+        <h2>Mapa</h2>
+        <p>O mapa interativo exibirá os setores censitários urbanos por faixa de distância e os espaços mapeados no município.</p>
+        <div id="mapa" class="espaco-interativo"></div>
+        <noscript>
+          <figure class="figura-estudo">
+            <img src="figures/3.0-scb-proximidade-setores-espacos-mapa-circulos-populacao-faixas.png" alt="Mapa de círculos proporcionais da população urbana de João Pessoa por faixa de distância até a praça ou parque mapeado no OpenStreetMap mais próximo." loading="lazy">
+            <figcaption>Visualização estática de síntese exibida quando o navegador não executa scripts.</figcaption>
+          </figure>
+        </noscript>
+      </section>
+
+      <section id="ranking-de-bairros">
+        <h2>Ranking de bairros</h2>
+        <p>O painel a seguir ordenará os bairros conforme a população residente acima do limiar de distância.</p>
+        <div id="ranking" class="espaco-interativo"></div>
+      </section>
+
+      <section id="metodo-e-limitacoes">
+        <h2>Método e limitações</h2>
+        <ul class="lista-simples">
+          <li>A medida adotada é a proximidade em linha reta até a borda do espaço mais próximo, e não acessibilidade por ruas, pois travessias, barreiras urbanas e relevo ficam de fora.</li>
+          <li>A distância calculada a partir de um ponto representativo do setor censitário vale para toda a população residente naquele setor.</li>
+          <li>O levantamento considera apenas o que está mapeado no OpenStreetMap; a ausência de registro na base não prova ausência de espaço nem de equipamento no terreno.</li>
+          <li>A área mínima dos espaços (<span data-valor="conv.area_minima">—</span>), os limiares de distância (<span data-valor="conv.limiar_curto">—</span> e <span data-valor="conv.limiar_longo">—</span>), as faixas de área (<span data-valor="conv.faixas_area">—</span>) e a faixa de associação de equipamentos (<span data-valor="conv.faixa_equipamentos">—</span>) são convenções do trabalho.</li>
+          <li>Setores sem moradores ficam fora da base populacional, e setores sob sigilo estatístico ficam fora das taxas por idade e por renda.</li>
+          <li>A variável de renda utilizada é a média mensal do responsável pelo domicílio no setor, tratando-se de leitura sobre o setor e não sobre pessoas ou famílias específicas.</li>
+          <li>O estudo descreve onde a população está mais distante dos espaços mapeados, sem explicar por que essa distribuição ocorre.</li>
+          <li>Uma checagem pontual com o cadastro municipal de praças e parques (Filipeia, mapa de fevereiro de 2021), feita fora do repositório e não reproduzida por ele, indicou que incluir os parques municipais reduz a parcela acima de <span data-valor="conv.limiar_longo">—</span>.</li>
+        </ul>
+        <div class="galeria-figuras" data-secao="metodo"></div>
+      </section>
+
+      <section id="dados-e-como-reproduzir">
+        <h2>Dados e como reproduzir</h2>
+        <p>Os dados combinam a malha de setores censitários e os agregados populacionais do IBGE com as feições geográficas de praças, parques e equipamentos extraídas do OpenStreetMap (referência de <span data-valor="base.data_osm">—</span>). Os arquivos JSON que alimentam esta página ficam no diretório <code>data/</code> do site.</p>
+        <p>Para reproduzir a análise a partir do código-fonte, execute os notebooks em sequência de 1.0 a 6.0 e, por fim, o notebook 7.0, que depende das saídas geradas pelos anteriores. Em um clone limpo sem a pasta <code>data/</code> preenchida, três testes que dependem dos arquivos de dados reais são pulados na suíte de verificação.</p>
+        <p>O código do projeto é distribuído sob licença MIT no repositório <a href="https://github.com/beltraosophia/GreenAccess-JP">beltraosophia/GreenAccess-JP</a>.</p>
+      </section>
+    </article>
   </main>
+
+  <footer class="rodape-pagina">
+    <img class="faixa-logos" src="assets/union_logo.png" alt="Logos das instituições parceiras">
+    <p>Os logos pertencem às respectivas instituições e não estão sob a licença do código (MIT).</p>
+    <p>Código-fonte: <a href="https://github.com/beltraosophia/GreenAccess-JP">github.com/beltraosophia/GreenAccess-JP</a> (licença MIT).</p>
+    <p>Dados espaciais: © contribuidores do <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (referência de <span data-valor="base.data_osm">—</span>).</p>
+    <p>Fonte demográfica: <a href="https://www.ibge.gov.br/">IBGE</a>, Censo Demográfico 2022.</p>
+  </footer>
 </body>
 </html>
 
