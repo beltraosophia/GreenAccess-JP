@@ -7,7 +7,10 @@
   <title>GreenAccess-JP — Proximidade a praças e parques em João Pessoa</title>
   <link rel="stylesheet" href="vendor/tufte.css">
   <link rel="stylesheet" href="pagina.css">
+  <link rel="stylesheet" href="vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="mapa.css">
   <script defer src="pagina.js"></script>
+  <script type="module" src="mapa.js"></script>
 </head>
 <body>
   <header class="cabecalho-pagina">
@@ -197,8 +200,8 @@
 
       <section id="secao-mapa">
         <h2>Mapa</h2>
-        <p>O mapa interativo exibirá os setores censitários urbanos por faixa de distância e os espaços mapeados no município.</p>
-        <div id="mapa" class="espaco-interativo"></div>
+        <p>O mapa mostra os setores censitários urbanos com moradores, cada um como um círculo de área proporcional à população, e as praças e parques mapeados no OpenStreetMap.</p>
+        <div id="mapa" class="espaco-interativo" role="region" aria-label="Mapa dos setores censitários urbanos e das praças e parques mapeados no OpenStreetMap"></div>
         <noscript>
           <figure class="figura-estudo">
             <img src="figures/3.0-scb-proximidade-setores-espacos-mapa-circulos-populacao-faixas.png" alt="Mapa de círculos proporcionais da população urbana de João Pessoa por faixa de distância até a praça ou parque mapeado no OpenStreetMap mais próximo." loading="lazy">
