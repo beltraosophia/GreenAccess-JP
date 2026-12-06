@@ -94,8 +94,8 @@
               <tr>
                 <th>Recorte</th>
                 <th>Base</th>
-                <th class="num">Acima do menor limiar</th>
-                <th class="num">Acima do maior limiar</th>
+                <th class="num">Acima de <span data-valor="conv.limiar_curto">—</span></th>
+                <th class="num">Acima de <span data-valor="conv.limiar_longo">—</span></th>
               </tr>
             </thead>
             <tbody id="tbody-recortes"></tbody>
@@ -120,8 +120,8 @@
                 <th>Quintil</th>
                 <th>Faixa de renda do setor</th>
                 <th>Base</th>
-                <th class="num">Acima do menor limiar</th>
-                <th class="num">Acima do maior limiar</th>
+                <th class="num">Acima de <span data-valor="conv.limiar_curto">—</span></th>
+                <th class="num">Acima de <span data-valor="conv.limiar_longo">—</span></th>
               </tr>
             </thead>
             <tbody id="tbody-quintis"></tbody>
@@ -174,8 +174,8 @@
             <thead>
               <tr>
                 <th>Conjunto considerado</th>
-                <th class="num">Acima do menor limiar</th>
-                <th class="num">Acima do maior limiar</th>
+                <th class="num">Acima de <span data-valor="conv.limiar_curto">—</span></th>
+                <th class="num">Acima de <span data-valor="conv.limiar_longo">—</span></th>
               </tr>
             </thead>
             <tbody id="tbody-leituras-equip"></tbody>
@@ -216,6 +216,7 @@
         <h2>Ranking de bairros</h2>
         <p>A tabela a seguir ordena os bairros de João Pessoa pelo número de pessoas que vivem mais longe de uma praça ou parque mapeado no OpenStreetMap. O percentual e a população de cada bairro acompanham esse número, e a busca filtra pelo nome.</p>
         <div id="ranking" class="espaco-interativo"></div>
+        <noscript><p>A tabela do ranking precisa de JavaScript. Os dados por bairro estão em <code>data/bairros.json</code>.</p></noscript>
       </section>
 
       <section id="metodo-e-limitacoes">
@@ -229,6 +230,8 @@
           <li>A variável de renda utilizada é a média mensal do responsável pelo domicílio no setor, tratando-se de leitura sobre o setor e não sobre pessoas ou famílias específicas.</li>
           <li>O estudo descreve onde a população está mais distante dos espaços mapeados, sem explicar por que essa distribuição ocorre.</li>
           <li>Uma checagem pontual com o cadastro municipal de praças e parques (Filipeia, mapa de fevereiro de 2021), feita fora do repositório e não reproduzida por ele, indicou que incluir os parques municipais reduz a parcela acima de <span data-valor="conv.limiar_longo">—</span>.</li>
+          <li>Praças e parques logo além do limite municipal aparecem no mapa e entram no cálculo de distância, porque o inventário não é recortado ao município; um setor na divisa pode estar mais perto de um espaço do município vizinho do que de qualquer espaço de João Pessoa.</li>
+          <li>No mapa, a área do círculo representa pessoas, e círculos opacos de setores populosos podem cobrir praças pequenas e contornos; setores sem moradores não têm círculo.</li>
         </ul>
         <div class="galeria-figuras" data-secao="metodo"></div>
       </section>
@@ -237,6 +240,7 @@
         <h2>Dados e como reproduzir</h2>
         <p>Os dados combinam a malha de setores censitários e os agregados populacionais do IBGE com as feições geográficas de praças, parques e equipamentos extraídas do OpenStreetMap (referência de <span data-valor="base.data_osm">—</span>). Os arquivos JSON que alimentam esta página ficam no diretório <code>data/</code> do site.</p>
         <p>Para reproduzir a análise a partir do código-fonte, execute os notebooks em sequência de 1.0 a 6.0 e, por fim, o notebook 7.0, que depende das saídas geradas pelos anteriores. Em um clone limpo sem a pasta <code>data/</code> preenchida, três testes que dependem dos arquivos de dados reais são pulados na suíte de verificação.</p>
+        <p>Para ver a página no computador, sirva a pasta <code>docs/</code> por HTTP (por exemplo, <code>uv run python -m http.server -d docs 8000</code>); abrir o arquivo diretamente não carrega o mapa.</p>
         <p>O código do projeto é distribuído sob licença MIT no repositório <a href="https://github.com/beltraosophia/GreenAccess-JP">beltraosophia/GreenAccess-JP</a>.</p>
       </section>
     </article>

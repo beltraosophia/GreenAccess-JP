@@ -186,7 +186,12 @@
         if (percentual === null) {
             return TRAVESSAO_AUSENTE;
         }
-        return FMT_PCT.format(percentual) + "%";
+        const textoFormatado = FMT_PCT.format(percentual) + "%";
+        if (percentual > ZERO && textoFormatado === FMT_PCT.format(ZERO) + "%") {
+            const menorExibivel = Math.pow(BASE_DECIMAL, -CASAS_PERCENTUAL);
+            return "menos de " + FMT_PCT.format(menorExibivel) + "%";
+        }
+        return textoFormatado;
     }
 
     function criarLinhaBairro(item, maximoPessoasAcima) {
@@ -377,6 +382,19 @@
 
         conteiner.textContent = "";
         conteiner.append(controles, wrapper, nota);
+        const totalZeros = todos.filter(function (item) {
+            return item.pessoasAcima === ZERO;
+        }).length;
+        if (totalZeros > ZERO) {
+            const notaZeros = document.createElement("p");
+            notaZeros.className = "ranking-nota";
+            notaZeros.textContent =
+                "Bairros com zero pessoas acima de " + limiarTexto +
+                " (" + FMT_INT.format(totalZeros) + " no total): nenhum setor com moradores " +
+                "desses bairros tem o ponto representativo a mais de " + limiarTexto +
+                " de uma praça ou parque mapeado no OpenStreetMap; por isso eles ficam no fim da ordem padrão.";
+            conteiner.append(notaZeros);
+        }
         renderizarCorpo();
     }
 
@@ -435,7 +453,8 @@
             proximaOrdenacao: proximaOrdenacao,
             ordenarBairros: ordenarBairros,
             obterMaiorLimiar: obterMaiorLimiar,
-            prepararBairros: prepararBairros
+            prepararBairros: prepararBairros,
+            formatarPercentual: formatarPercentual
         };
     }
 }());
